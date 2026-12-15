@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    /* 基础语言级别 */
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM"],
+
+    /* 类型扫描：只拉我们需要的 */
+
+    /* 模块解析 & 路径 */
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* 输出目录 */
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* 严格检查（可选，但推荐） */
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -5,7 +5,6 @@ import { MermaidConfig } from "mermaid";
 
 export { MermaidMarkdown } from "./mermaid-markdown";
 export { MermaidPlugin } from "./mermaid-plugin";
-
 export { UserConfig };
 
 declare module "vitepress" {
@@ -18,6 +17,7 @@ declare module "vitepress" {
 export const withMermaid = (config: UserConfig) => {
   if (!config.markdown) config.markdown = {};
   const markdownConfigOriginal = config.markdown.config || (() => {});
+  //如果使用 defineConfig 时，markdown自定义属性不会生效
   config.markdown.config = (...args) => {
     MermaidMarkdown(...args, config.mermaidPlugin);
     markdownConfigOriginal(...args);
